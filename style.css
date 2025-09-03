@@ -1,0 +1,50 @@
+body {
+    color: rgb(235, 228, 228);
+    font-family: "Berkshire Swash", cursive;
+    background-color: rgb(214, 208, 203);
+  }
+  
+  button {
+    background-color: rgb(205, 94, 113);
+    border-radius: 25px;
+  }
+  
+  button:hover {
+    background-color: rgb(192, 31, 31);
+    cursor: pointer;
+  }
+  
+  img {
+    max-width: 100px;
+    border: 3px dotted rgb(65, 63, 63);
+  }
+  
+  select {
+    margin-bottom: 5px;
+  }
+  
+  #container {
+    width: 350px;
+    height: 600px;
+    text-align: center;
+    margin: auto;
+    padding: 25px;
+    background: url("https://c8.alamy.com/comp/3BJYTXA/chuck-norris-portrait-of-the-american-actor-and-martial-artist-carlos-ray-chuck-norris-b-1940-in-2015-3BJYTXA.jpg");
+    background-repeat: no-repeat;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+  }
+  
+  #title,
+  label {
+    text-shadow: -1px -1px 3px red, 1px 2px 1px black;
+    padding: 5px;
+    width: 100%;
+  }
+  
+  #display-joke {
+    background: rgba(206, 25, 25, 0.8);
+    background-color: rgb(181, 157, 157);
+    color: black;
+    text-shadow: 1px 1px 1px rgba(255, 0, 0, 0.9);
+    padding: 25px;
+  }
