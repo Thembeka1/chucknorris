@@ -1,7 +1,7 @@
 h2{
   font-style: italic;
   color: rgb(16, 16, 16);
-  margin-left: 420PX;
+  margin-left: 500PX;
 }
 nav{
   word-spacing: 540px;
@@ -63,7 +63,7 @@ body {
     padding: 25px;
   }
   #welcome{ 
-    margin-left: 420px;
+    margin-left: 500px;
     color: rgb(25, 6, 197);
     font-weight: bolder;
     font-size: larger;
