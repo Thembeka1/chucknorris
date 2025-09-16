@@ -54,3 +54,18 @@ async function fetchJoke() {
     console.error(error);
   }
 }
+
+ 
+  // Check if user is logged in
+  document.addEventListener("DOMContentLoaded", () => {
+    const loggedInUser = localStorage.getItem("loggedInUser");
+
+    if (!loggedInUser) {
+      // If no user is found, redirect to login page
+      window.location.href = "login.html";
+    } else {
+      // If logged in, show the username in the header
+      document.querySelector("h2").innerText = `HELLO ${loggedInUser.toUpperCase()}`;
+    }
+  });
+
